@@ -147,7 +147,7 @@ static inline bool tdx_supports_tdisp(const struct tdx_sys_info *sysinfo)
 	if (!(sysinfo->features.tdx_features0 & TDX_FEATURES0_TDXCONNECT))
 		return false;
 
-	return false; /* To be enabled when kernel is ready */
+	return true;
 }
 
 int tdx_guest_keyid_alloc(void);
